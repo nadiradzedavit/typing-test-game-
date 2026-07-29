@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="monkeytype.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="sub-options" id="subOptions">
+        <button class="opt-btn active" data-value="30">30s</button>
+        <button class="opt-btn" data-value="60">60s</button>
+        <button class="opt-btn" data-value="120">120s</button>
+      </div>
+      <input type="text" class="input-field" />
+      <div class="content-box">
+        <div class="typing-text">
+          <p></p>
+        </div>
+        <div class="content">
+          <ul class="result-details">
+            <li class="time">
+              <p>Time Left:</p>
+              <span><b>60</b>s</span>
+            </li>
+            <li class="mistake">
+              <p>Mistakes:</p>
+              <span>0</span>
+            </li>
+            <li class="wpm">
+              <p>WPM:</p>
+              <span>0</span>
+            </li>
+            <li class="cpm">
+              <p>CPM:</p>
+              <span>0</span>
+            </li>
+          </ul>
+          <button>Try Again</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="paragraphs.js"></script>
+    <script src="monkeytype.js"></script>
+  </body>
+</html>
